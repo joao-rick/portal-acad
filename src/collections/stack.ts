@@ -1,0 +1,1 @@
+export class Stack<T> { private values:T[]=[]; push(value:T):void{this.values.push(value)} pop():T|undefined{return this.values.pop()} peek():T|undefined{return this.values.at(-1)} get size():number{return this.values.length} }

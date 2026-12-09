@@ -1,0 +1,2 @@
+import type { Student } from "../domain/models/index.ts";
+export class StudentRepository { private students=new Map<string,Student>(); save(s:Student):void{this.students.set(s.enrollment,s)} find(e:string):Student|undefined{return this.students.get(e)} delete(e:string):boolean{return this.students.delete(e)} all():Student[]{return [...this.students.values()]} get size():number{return this.students.size} }

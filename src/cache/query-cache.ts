@@ -1,0 +1,1 @@
+export class QueryCache<K,V>{private values=new Map<K,V>();has(k:K):boolean{return this.values.has(k)}get(k:K):V|undefined{return this.values.get(k)}set(k:K,v:V):void{this.values.set(k,v)}invalidate(k:K):void{this.values.delete(k)}}

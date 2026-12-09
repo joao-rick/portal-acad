@@ -1,0 +1,2 @@
+type Node={value:number,left?:Node,right?:Node};
+export class NumericBST {private root?:Node;insert(value:number):boolean{if(!this.root){this.root={value};return true}let n=this.root;for(;;){if(value===n.value)return false;const key=value<n.value?"left":"right";if(!n[key]){n[key]={value};return true}n=n[key]!}}inOrder():number[]{const out:number[]=[];const walk=(n?:Node)=>{if(n){walk(n.left);out.push(n.value);walk(n.right)}};walk(this.root);return out}height():number{const h=(n?:Node):number=>n?1+Math.max(h(n.left),h(n.right)):-1;return h(this.root)}}
